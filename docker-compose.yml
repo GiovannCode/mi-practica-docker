@@ -1,0 +1,6 @@
+services:
+  angular-nginx:
+    build: .
+    ports:
+      - "8085:80"
+    container_name: angular-nginx
